@@ -13,7 +13,7 @@ This project is a web application that generates a word cloud from user-provided
 1. Clone the repository:
     ```sh
     git clone https://github.com/aatuodcrd/sentences-cloud.git
-    cd sentence-cloud-generator
+    cd sentences-cloud
     ```
 
 2. Create and activate a conda environment:
@@ -27,7 +27,7 @@ This project is a web application that generates a word cloud from user-provided
     pip install -r requirements.txt
     ```
 
-4. Create a `.env` file and add your Groq API key:
+4. Create a `.env` file in the project root (it is git-ignored, never commit it) and add your Groq API key:
     ```env
     GROQ_API_KEY=your_groq_api_key
     ```
@@ -53,4 +53,4 @@ This project is a web application that generates a word cloud from user-provided
 - `utils/default_sentences.py`: Contains a list of default sentences.
 - `requirements.txt`: Lists the required Python packages.
 - `.gitignore`: Specifies files and directories to be ignored by Git.
-- `.env`: Environment file containing the Groq API key.
+- `.env`: Your local Groq API key — you create it (step 4); it is not in the repo.
